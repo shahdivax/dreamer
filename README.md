@@ -150,7 +150,7 @@ podman info
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/Divaxshah/dreamer.git
+git clone https://github.com/shahdivax/dreamer.git
 cd dreamer
 
 # Install all dependencies (web + preview-router)
